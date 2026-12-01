@@ -1,0 +1,15 @@
+{
+  "name": "agro-erp-pos",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Meva-sabzavot savdo, kassa va ombor boshqaruvi (AgroERP & POS)",
+  "scripts": {
+    "install:all": "npm --prefix backend install && npm --prefix frontend install",
+    "dev": "npx concurrently -n API,WEB -c emerald,sky \"npm --prefix backend run dev\" \"npm --prefix frontend run dev\"",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "seed": "npm --prefix backend run seed",
+    "build": "npm --prefix frontend run build",
+    "build:pages": "npm --prefix frontend run build:pages"
+  }
+}
